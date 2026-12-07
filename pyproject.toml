@@ -1,0 +1,24 @@
+[project]
+name = "ai-media-module2"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "MiaoYu0923", email = "122121333@umail.ucc.ie" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "nebius-serverless>=0.2.1,<0.3",
+    "pillow>=13.0.0",
+    "pydantic-ai>=2.79.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+ai-media-module2 = "ai_media_module2:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
